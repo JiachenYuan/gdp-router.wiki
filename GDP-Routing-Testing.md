@@ -14,5 +14,5 @@ For the test, we want to make sure that routing information is properly updated 
 
 ## Adding switch 2
 `cargo run -- -m 3 -a <ip> -t <ip> `
-    * `-a <ip>`: send neighbor request to switch with given ip address. Establishes a direct link with the neighbor.
-    * `-t <ip>`: after establishing a link, sending a test packet.
+* `-a <ip>`: send neighbor request to switch with given ip address. Establishes a direct link with the neighbor.
+* `-t <ip>`: after establishing a link, sending a test packet.
