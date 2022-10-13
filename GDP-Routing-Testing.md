@@ -3,9 +3,11 @@ For the test, we want to make sure that routing information is properly updated 
 **With flooding commented out at the moment, networks with > 2 switches will not have full information.**
 
 # Example
+```
  ┌────────┐   ┌────────┐
  │Switch 1│◄─►│Switch 2│
  └────────┘   └────────┘
+```
 
 ## Starting initial switch 1
 `cargo run -- -m 3`
