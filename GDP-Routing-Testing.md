@@ -13,7 +13,8 @@ For the test, we want to make sure that routing information is properly updated 
 `cargo run -- -m 3`
 
 ## Adding switch 2
-`cargo run -- -m 3 -a <ip> -t <ip> `
+`cargo run -- -m 3 -a <ip_of_switch_1> [-t <ip_of_packet_recv>]`
 * `-a <ip>`: send neighbor request to switch with given ip address. Establishes a direct link with the neighbor.
-* `-t <ip>`: after establishing a link, sending a test packet.
-** test
+* (Optional) `-t <ip>`: after establishing a link, sends a test packet to switch with given ip.
+
+**Note: -t does not work with capsule bug and should not be used.**
