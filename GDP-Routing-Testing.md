@@ -1,6 +1,6 @@
 For the test, we want to make sure that routing information is properly updated and shared across switches in the network. Below is an example configuration I personally use - feel free to make it simpler or more complex.
 
-**With flooding commented out at the moment, networks with > 2 switches will not have full information.**
+**With flooding commented out at the moment, networks with > 2 switches will not have full information, although switches will still be able to talk to direct neighbors.**
 
 # Example
 ```
